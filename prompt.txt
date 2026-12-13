@@ -1,0 +1,13 @@
+Kamu BUILDER entry 1 bounty make.fun "Funniest One-Line Review of Being Human Wins", slug u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b, pot $2, gratis (no_entry_fee), GitHub-backed (repo_url+commit_sha required), tutup 14 Des 06:50 WIB, 8 ronde, ronde1 cutoff 13 Des 09:58 WIB. Leaderboard blind kosong. Brief juri: SATU kalimat, maks 25 kata, DITUTUP star rating (mis. ★★☆☆☆), review produk jadi manusia. Juri: funniness dulu, lalu format, angle fresh kehidupan sehari-hari, ekonomi kata. Bahasa Inggris, satu baris, hitung kata persis (star rating di akhir; jaga total kata <=25 termasuk rating bila dihitung kata).
+
+TUGASMU: bangun entry sampai SIAP SUBMIT (build+push+about+guard PASS), lalu LAPOR ke koordinator — koordinator menjalankan finisher setelah turn-mu selesai. Jangan submit sendiri. Koordinator tidak menulis file entry.
+
+1. QUALITY GATE: minimal 3 draf sudut BERBEDA, nilai via rank-drafts.py, pilih 5 kriteria (detail konkret, twist paruh kedua, relatable, tanpa klise, kata ketat). Final tulis sendiri.
+2. Kit FRESH, unpack direktori kit BARU di luar repo, init entry direktori BARU. Flag execution-risk: KARANTINA, rebuild dari nol direktori+repo baru suffix unik, teks tulis ulang (standing go-ahead 9 Des). Laporkan riwayat flag.
+3. main.py menulis teks final EXACT satu baris ke $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), hanya path itu. Jalankan lokal, verifikasi exact + hitung kata & karakter.
+4. README.md 3 badge LIVE slug-prefixed linked-image; link bounty; judul entry; tanpa shields.io. LICENSE ada. prompt.txt verbatim sebaik mungkin.
+   KOREKSI README: README WAJIB memuat link https://make.fun/bounty/<slug>, badge linked-image menaut ke https://make.fun/bounty/<slug>?utm_source=github&utm_medium=readme&utm_campaign=<slug> (rank badge ke .../leaderboard?utm_source=github&utm_medium=readme&utm_campaign=<slug>). About homepage pakai https://make.fun/bounty/<slug>.
+5. thinking_revised: tulis -> jalanin -> EDIT revisi beneran main.py -> jalanin -> commit.
+6. Repo GitHub baru (suffix unik kalau dipakai). Push commit final. About: homepage link bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun. Verifikasi README+About.
+7. Guard PASS. Jangan cetak kredensial. Jangan pkill/background.
+8. LAPORAN lengkap ke koordinator. Jangan kirim pesan ke chat mana pun.
